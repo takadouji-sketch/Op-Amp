@@ -18,7 +18,8 @@ nearly 20 mA, meeting the requirements for a 50 Ω coaxial line driver and dedic
 amplifier.
 Keywords: BiCMOS, Op-Amp, 50 Ω Line Driver, Flipped Voltage Follower (FVF), PTAT,
 Class AB, Miller Compensation.
-
+Circuit Schematic:
+<img width="2566" height="1130" alt="Screenshot 2026-12-15 151330" src="https://github.com/user-attachments/assets/7996c2c8-6689-4b8f-9817-30b25ca141d0" />
 Design Specification:
 <img width="986" height="326" alt="thongso" src="https://github.com/user-attachments/assets/1e74caec-317d-4e8c-aa76-d4b9939cc939" />
 Simulation:
